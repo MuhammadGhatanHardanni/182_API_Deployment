@@ -1,23 +1,35 @@
-## REGISTER
-<img width="1917" height="1047" alt="image" src="https://github.com/user-attachments/assets/f2f7f879-637d-46f6-98ce-e78f9a4a47c5" />
+# 182_API_Deployment
 
-## LOGIN
-<img width="1917" height="1036" alt="image" src="https://github.com/user-attachments/assets/7a88521c-1e48-435c-8789-0e9fe91e4fe2" />
+REST API Komik dengan autentikasi JWT (Express.js, Sequelize, PostgreSQL / Supabase) yang di-deploy ke Vercel.
+
+- **Link GitHub:** https://github.com/MuhammadGhatanHardanni/182_API_Deployment
+- **Link Vercel:** https://182-api-deployment.vercel.app
+
+---
+
+## DASHBOARD VERCEL
+![Dashboard Vercel](./screenshots/01-dashboard-vercel.jpg)
+
+## REGISTER (`POST /api/register`)
+![Register](./screenshots/02-register.png)
+
+## LOGIN (`POST /api/login`)
+![Login](./screenshots/03-login.jpg)
 
 ## BEARER TOKEN
-<img width="1917" height="607" alt="image" src="https://github.com/user-attachments/assets/6331873d-3b3a-422c-8ecb-273dfab2edef" />
+![Bearer Token](./screenshots/04-bearer-token.jpg)
 
-## MEMBUAT KOMIK
-<img width="1917" height="1043" alt="image" src="https://github.com/user-attachments/assets/81f096b2-ca69-49e8-b341-a385c3e0062a" />
+## MEMBUAT KOMIK (`POST /api/komik`)
+![Membuat Komik](./screenshots/05-create-komik.png)
 
-## GET DATA KOMIK
-<img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/c75f4df1-d382-455b-b5d6-b5be8b3e8c67" />
+## GET DATA KOMIK (`GET /api/komik`)
+![Get Data Komik](./screenshots/06-get-all-komik.jpg)
 
-## GET DATA BY ID
-<img width="1917" height="1046" alt="image" src="https://github.com/user-attachments/assets/6dd74d54-957d-4f6c-b3e2-19f3c41947ba" />
+## GET DATA BY ID (`GET /api/komik/:id`)
+![Get Data By ID](./screenshots/07-get-komik-by-id.jpg)
 
-## UPDATE KOMIK
-<img width="1917" height="1040" alt="image" src="https://github.com/user-attachments/assets/a8513446-17c1-484b-9e24-574d3e68647b" />
+## UPDATE KOMIK (`PUT /api/komik/:id`)
+![Update Komik](./screenshots/08-update-komik.jpg)
 
-## DELETE KOMIK
-<img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/70aaaadf-15bc-40e1-ac51-3c7469385746" />
+## DELETE KOMIK (`DELETE /api/komik/:id`)
+![Delete Komik](./screenshots/09-delete-komik.png)
